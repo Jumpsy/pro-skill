@@ -1,0 +1,18 @@
+{
+  "name": "pro-skill",
+  "version": "0.1.0",
+  "description": "Turns Claude Code into a senior+ engineering peer that ships production-grade software: architecture, TDD, strict types, security, performance, observability, and taste. No hand-holding. The inverse of noob-skill.",
+  "author": { "name": "Jacob Hurvitz" },
+  "homepage": "https://github.com/Jumpsy/pro-skill",
+  "license": "MIT",
+  "keywords": ["senior", "production-grade", "architecture", "tdd", "security", "skill"],
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          { "type": "command", "command": "${CLAUDE_PLUGIN_ROOT}/hooks/seed-prefs.sh" }
+        ]
+      }
+    ]
+  }
+}

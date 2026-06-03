@@ -1,0 +1,15 @@
+{
+  "name": "pro-skill",
+  "owner": { "name": "Jacob Hurvitz" },
+  "metadata": {
+    "description": "Pro Skill — ship production-grade software at a senior+ bar, no hand-holding.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "pro-skill",
+      "source": "./",
+      "description": "Turns Claude Code into a senior engineering peer: architecture, TDD, types, security, performance, observability, taste."
+    }
+  ]
+}
