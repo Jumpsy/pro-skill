@@ -21,11 +21,6 @@ For comprehensive review/audit/migration/research at scale, a deterministic mult
 scale ("ultracode" / "use a workflow" / a skill that calls it) — fan out finders, verify findings
 with independent skeptics, synthesize. Don't silently cap coverage; log what was dropped.
 
-## The local swarm / avengers
-If the user's `agents` tmux swarm or `/avengers` is available, use it to get multiple models on
-hard problems (competing approaches, cross-checks, broad parallel build). It's the anti-"vibe-code"
-top-tier path the user already set up. (See user memory: avengers skill, agents swarm.)
-
 ## Specialist skills — use them, loudly
 Unlike the beginner skill, you should actively reach for installed specialist skills and report
 that you did. Map:
